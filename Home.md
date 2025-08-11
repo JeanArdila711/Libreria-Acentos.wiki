@@ -199,4 +199,111 @@ K) **Physical/Mental Considerations:**
 - **RESTful API:**  
   An API that follows the constraints of the REST (Representational State Transfer) architectural style, commonly used for web services.
 
+
 ***
+---
+
+# 🖥️ 2. Overall Description
+
+## 🌐 2.1 Product Perspective
+
+The Nexus platform is a web-based standalone application serving as the digital extension of the Acentos bookstore. It operates independently but is designed for future integration with external APIs, such as an AI-powered recommendation engine, and optional third-party payment systems. It will be fully compatible with modern browsers and standard internet infrastructure.
+
+- **System Interfaces:**  
+  - API interface for AI recommendations *(future)*.  
+  - Optional payment gateway integration *(future)*.  
+
+- **User Interfaces:**  
+  - Responsive GUI accessible via desktop and mobile.  
+  - Navigation via menus, search bar, and filters.  
+
+- **Hardware Interfaces:**  
+  - Standard user devices with internet connection.  
+  - Server hosting with adequate CPU/RAM.  
+
+- **Software Interfaces:**  
+  - Django (backend)  
+  - PostgreSQL (database)  
+  - HTML/CSS/JavaScript (frontend)  
+  - REST APIs for integration  
+
+- **Communications Interfaces:**  
+  - HTTP/HTTPS protocols  
+
+- **Memory:**  
+  - Sufficient storage for catalog, accounts, and orders.  
+  - Indexed database for optimized queries.  
+
+- **Operations:**  
+  - Continuous operation with scheduled maintenance.  
+  - Admin access for content and user management.  
+
+- **Site Adaptation:**  
+  - Hosting with Django + PostgreSQL support.  
+  - Configurations for dev and production environments.
+
+---
+
+## ⚙️ 2.2 Product Functions
+
+1. **User Registration & Authentication**  
+   - Create accounts with verification  
+   - Secure login & password reset  
+
+2. **Book Catalog Management**  
+   - Search, filter, and view book details  
+
+3. **Promotions & Offers**  
+   - Highlight discounts and featured titles  
+
+4. **Order Placement (In-store Pickup)**  
+   - Submit pickup requests  
+   - Receive digital ticket *(future)*  
+
+5. **AI Book Recommendations** *(future)*  
+   - Personalized suggestions via API  
+
+6. **Administrative Tools**  
+   - Manage catalog, users, and promotions  
+
+---
+
+## 👥 2.3 User Classes and Characteristics
+
+- **General Public:** All ages, basic web literacy.  
+- **University Students/Staff:** Higher digital literacy, seeking academic and leisure materials.  
+- **Accessibility:** Clear typography, responsive design, adjustable font sizes.  
+- **Customer Behavior:** Price-sensitive users, promotion seekers, and AI-curated readers.
+
+---
+
+## 🚧 2.4 Operating Environment
+
+- **Client Side:** Modern browsers (Chrome, Firefox, Edge, Safari) on desktop and mobile.  
+- **Server Side:** Django + PostgreSQL running on a Linux-based hosting environment.  
+- **Network:** Stable internet connection; HTTPS for all transactions.  
+
+---
+
+## 📉 2.5 Design and Implementation Constraints
+
+- Compliance with Colombian e-commerce and data protection laws (*Habeas Data*).  
+- Hosting must support Django and PostgreSQL.  
+- Third-party API limitations (quotas, downtime).  
+- Performance impact under heavy simultaneous access.
+
+---
+
+## 🔄 2.6 User Documentation
+
+- Online help section  
+- FAQ page  
+- Step-by-step guides for common tasks (registration, ordering, searching)
+
+---
+
+## 📦 2.7 Assumptions and Dependencies
+
+- External inventory data is accurate and regularly updated.  
+- Future AI API will be available and stable.  
+- Users have access to devices with internet connectivity.  

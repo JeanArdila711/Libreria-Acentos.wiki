@@ -307,3 +307,54 @@ The Nexus platform is a web-based standalone application serving as the digital 
 - External inventory data is accurate and regularly updated.  
 - Future AI API will be available and stable.  
 - Users have access to devices with internet connectivity.  
+---
+# 5. Project Management 
+
+##  Weekly Meeting Records
+
+| **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
+|-------------|--------------------------------|----------------------------------|----------------|
+| **Diego Eduardo Chourio García** | Set up the Django development environment and the deployment diagram. | Implement the user authentication and registration module. | Adjust SMTP mail server parameters for sending confirmations. |
+| **Jerónimo Restrepo Cardona** | Designed the data model for the catalog and the database structure. | Integrate the catalog with the external inventory source. | External inventory not updated in real time. |
+| **Sara Echeverri Gómez** | Developed the product vision templates and user stories. | Add the promotions section. | Adjust style compatibility in older browsers. |
+| **JEAN CARLO ARDILA** | Created the domain diagram. | Improve query performance. | Slow queries when handling large volumes of data. |
+| **Yessetk Rodriguez** | Created the homepage, set up navigation, and helped create the domain diagram. | Implement the order module for in-store pickup and digital ticket generation. | Missing final OpenAI API. |
+
+---
+
+## Team Retrospective
+
+###  What should we continue doing? (Best practices)
+- Maintain constant communication within the workgroup.  
+- Document progress and changes in the GitHub repository.  
+- Use version control for each developed module.  
+- Hold weekly meetings to align tasks and objectives.  
+
+###  What should we start doing? (Process improvements)
+- Implement automated unit tests for each module.  
+- Define a clearer workflow for integrations.  
+- Assign cross-code reviews before each merge.  
+- Plan tasks in more detail using Kanban boards.  
+
+###  What should we stop doing? (Process problems and bottlenecks)
+- Avoid developing without confirming necessary external dependencies.  
+- Stop accumulating tasks without logging them in the backlog.  
+- Reduce last-minute changes to requirements without team consensus.  
+
+---
+
+## 📋 Top 10 Project Requirements
+
+1. The system must allow user registration and login with email verification.  
+2. It must have an updated book catalog, filterable by category, author, and price.  
+3. The catalog must integrate with the external inventory source.  
+4. It must allow adding books to a shopping cart.  
+5. Implement an order module with an in-store pickup option.  
+6. Generate a digital ticket for each purchase made.  
+7. Display promotions and discounts in a featured section.  
+8. The design must be responsive and adaptable to mobile devices.  
+9. It must include a search bar with advanced filters.  
+10. All information must be stored in a secure PostgreSQL database.  
+
+---
+

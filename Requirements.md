@@ -1,4 +1,5 @@
 # ⚙️ 3.1  Functional Requirements
+
 The FRs define the key functions that will ensure the platform achieves its goal: selling books efficiently and securely. These are the actions users will be able to perform (register, search, filter, purchase) and that administrators will be able to manage (add books, update stock, view orders). Without these functions, the system would not fulfill its purpose.
 ---
 - **FR01 – User Registration**

@@ -1,4 +1,4 @@
-# 3.1  Functional Requirements
+# ⚙️ 3.1  Functional Requirements
 - **FR01 – User Registration**
 The system shall allow account creation with full name, valid email, and password to enable access to personalized features.
 
@@ -59,7 +59,7 @@ The system shall display each user’s order history including date, status, and
 - **FR20 – Help and Recommendation Chatbot**
 The system shall include a chatbot that answers at least 20 predefined FAQs and provides book recommendations on request.
 
-## 3.2 Usability Requirements (UR)
+# 🎯 3.2 Usability Requirements (UR)
 - **UR01 – Easy Task Completion**
 At least 80% of new users should be able to complete main actions (like searching, adding items to the cart, or simulating a purchase) in less than 5 minutes without help.
 
@@ -75,7 +75,7 @@ The interface should have good contrast and clear text so it’s easy for everyo
 - **UR05 – Helpful Error Messages**
 Error messages should clearly explain the problem and tell users how to fix it.
 
-## 3.3 Database Requirements (DBR)
+# 🗄️ 3.3 Database Requirements (DBR)
 - **DBR01 – Unique Identifiers**
 Each main entity (User, Book, Order, Review) shall have a unique primary key.
 
@@ -91,7 +91,7 @@ Orders shall include user ID, date, status, and total amount.
 - **DBR05 – Chatbot Conversation History**
 The database shall store chatbot conversation logs for 12 months unless deletion is requested.
 
-## 3.4 Constraints (CR)
+# ⛔ 3.4 Constraints (CR)
 - **CR01 – Technology Stack**
 The system shall be developed in Django (Python 3.12).
 

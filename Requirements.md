@@ -58,3 +58,51 @@ The system shall display each user’s order history including date, status, and
 
 - FR20 – Help and Recommendation Chatbot
 The system shall include a chatbot that answers at least 20 predefined FAQs and provides book recommendations on request.
+
+## Usability Requirements (UR)
+- UR01 – Easy Task Completion
+At least 80% of new users should be able to complete main actions (like searching, adding items to the cart, or simulating a purchase) in less than 5 minutes without help.
+
+- UR02 – Fast Loading
+The homepage and product catalog should load in under 3 seconds on a normal internet connection.
+
+- UR03 – Works on Any Device
+The design must look and work well on screens of all sizes, from mobile phones to desktop monitors.
+
+- UR04 – Easy to Read
+The interface should have good contrast and clear text so it’s easy for everyone to read.
+
+- UR05 – Helpful Error Messages
+Error messages should clearly explain the problem and tell users how to fix it.
+
+## Database Requirements (DBR)
+- DBR01 – Unique Identifiers
+Each main entity (User, Book, Order, Review) shall have a unique primary key.
+
+- DBR02 – Secure Credential Storage
+Passwords shall be stored using salted one-way hashing.
+
+- DBR03 – Referential Integrity
+The database shall maintain referential integrity between related entities.
+
+- DBR04 – Orders with Status
+Orders shall include user ID, date, status, and total amount.
+
+- DBR05 – Chatbot Conversation History
+The database shall store chatbot conversation logs for 12 months unless deletion is requested.
+
+## Constraints (CR)
+- CR01 – Technology Stack
+The system shall be developed in Django (Python 3.12).
+
+- CR02 – Browser Compatibility
+The application shall be compatible with current Chrome and Firefox versions on desktop and mobile.
+
+- CR03 – Payment Gateway Compliance
+The payment gateway shall meet applicable security standards such as PCI DSS.
+
+- CR04 – Data Protection
+Personal data handling shall comply with Law 1581 of 2012 and related regulations.
+
+- **CR05 – Chatbot Latency**
+The chatbot shall respond to 95% of requests in under 2 seconds under normal load.

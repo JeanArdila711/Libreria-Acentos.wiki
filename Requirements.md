@@ -1,4 +1,6 @@
 # ⚙️ 3.1  Functional Requirements
+The FRs define the key functions that will ensure the platform achieves its goal: selling books efficiently and securely. These are the actions users will be able to perform (register, search, filter, purchase) and that administrators will be able to manage (add books, update stock, view orders). Without these functions, the system would not fulfill its purpose.
+---
 - **FR01 – User Registration**
 The system shall allow account creation with full name, valid email, and password to enable access to personalized features.
 
@@ -60,6 +62,8 @@ The system shall display each user’s order history including date, status, and
 The system shall include a chatbot that answers at least 20 predefined FAQs and provides book recommendations on request.
 
 # 🎯 3.2 Usability Requirements (UR)
+The URs ensure that everything already in the system is easy and pleasant to use. They are meant to make sure that anyone, even first-time visitors, can find a book, add it to the cart, and complete the purchase without getting lost. They also ensure that the design is fast, clear, and works equally well on both mobile devices and desktop computers.
+---
 - **UR01 – Easy Task Completion**
 At least 80% of new users should be able to complete main actions (like searching, adding items to the cart, or simulating a purchase) in less than 5 minutes without help.
 
@@ -76,6 +80,8 @@ The interface should have good contrast and clear text so it’s easy for everyo
 Error messages should clearly explain the problem and tell users how to fix it.
 
 # 🗄️ 3.3 Database Requirements (DBR)
+In this project, the DBRs set the rules to make sure information is always well-organized, protected, and available. This includes ensuring that each user, book, and order has a unique identifier, that information is kept secure (especially passwords and payment data), and that relationships between data remain consistent so the catalog, purchase history, and chatbot always display correct information.
+---
 - **DBR01 – Unique Identifiers**
 Each main entity (User, Book, Order, Review) shall have a unique primary key.
 
@@ -92,6 +98,8 @@ Orders shall include user ID, date, status, and total amount.
 The database shall store chatbot conversation logs for 12 months unless deletion is requested.
 
 # ⛔ 3.4 Constraints (CR)
+The CRs are fixed conditions that cannot be changed and that guide the development. In this project, they include using Django with Python 3.12, working with PostgreSQL, complying with data protection laws, and ensuring compatibility with key browsers. They also cover security and performance standards, such as having the chatbot respond quickly and making sure payments are processed securely.
+---
 - **CR01 – Technology Stack**
 The system shall be developed in Django (Python 3.12).
 

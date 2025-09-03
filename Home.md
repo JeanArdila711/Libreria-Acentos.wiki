@@ -311,7 +311,7 @@ The Nexus platform is a web-based standalone application serving as the digital 
 # 5. Project Management 
 
 ##  Weekly Meeting Records
-###   Weekly 1
+###   Week 1
 
 | **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
 |-------------|--------------------------------|----------------------------------|----------------|

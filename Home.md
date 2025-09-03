@@ -343,6 +343,19 @@ The Nexus platform is a web-based standalone application serving as the digital 
 - Reduce last-minute changes to requirements without team consensus.  
 
 ---
+###   Week 2
+
+| **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
+|-------------|--------------------------------|----------------------------------|----------------|
+| **Diego Eduardo Chourio García** | Implement the user authentication and registration module. | Connect the database with the website. | Integrating the book information into the website using the database may cause compatibility errors. |
+| **Jerónimo Restrepo Cardona** | Integrate the catalog with the external inventory source. | Design the component model. | Define a uniform level of detail for the components. |
+| **Sara Echeverri Gómez** | Add the promotions section. | Update the Kanban, set up the homepage, and create the progress demo video. | Update the Kanban correctly and consistently with the actual progress of the project.|
+| **Jean Carlo Ardila** | Improve query performance. | Create the section introduction and develop the Relational Database Model. | Integrate the section introduction with the main code.|
+| **Yessetk Rodriguez** | Implement the order module for in-store pickup and digital ticket generation. | Implement the search filters, the promotions functionality, the catalog module, and also develop the mockups.| Managing the complexity of implementing several functionalities simultaneously.|
+| **Tomas Posada Suarez** | Align requirements with implementation of order module and API integration. | Develop the Deployment Diagram.| Guarantee that the deployment diagram remains up-to-date and consistent with the real system architecture.|
+
+
+---
 
 ## 📋 Top 10 Project Requirements
 

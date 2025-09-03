@@ -347,7 +347,7 @@ The Nexus platform is a web-based standalone application serving as the digital 
 
 | **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
 |-------------|--------------------------------|----------------------------------|----------------|
-| **Diego Eduardo Chourio García** | Developed and implemented the user authentication and registration module. | Connect the database with the website. | Integrating the book information into the website using the database may cause compatibility errors. |
+| **Diego Eduardo Chourio García** | Implemented the user authentication and registration module. | Connect the database with the website. | Integrating the book information into the website using the database may cause compatibility errors. |
 | **Jerónimo Restrepo Cardona** | Integrated the catalog with the external inventory source. | Design the component model. | Define a uniform level of detail for the components. |
 | **Sara Echeverri Gómez** | Added the promotions section. | Maintaining the Kanban, establishing the homepage, and creating the progress demo video. | Updating the Kanban correctly and consistently with the actual project progress.|
 | **Jean Carlo Ardila** | Improved query performance. | Create the section introduction and develop the Relational Database Model. | Integrating the section introduction with the main code.|

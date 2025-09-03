@@ -320,6 +320,7 @@ The Nexus platform is a web-based standalone application serving as the digital 
 | **Sara Echeverri Gómez** | Developed the product vision templates and user stories. | Add the promotions section. | Adjust style compatibility in older browsers. |
 | **JEAN CARLO ARDILA** | Created the domain diagram. | Improve query performance. | Slow queries when handling large volumes of data. |
 | **Yessetk Rodriguez** | Created the homepage, set up navigation, and helped create the domain diagram. | Implement the order module for in-store pickup and digital ticket generation. | Missing final OpenAI API. |
+| **Tomas Posada** | Defined the system requirements and technical constraints. 
 
 ---
 

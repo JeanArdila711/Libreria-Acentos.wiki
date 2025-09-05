@@ -100,8 +100,12 @@ The Promotions Page highlights special offers such as “2x1 on selected books�
 
 ### C) Login Page
 
-The Login Page provides a simple and secure interface for user authentication. It includes fields for entering username and password, ensuring quick access to personalized services such as order history and recommendations. Filters and search functions remain visible, preserving the browsing experience even while accessing the login form.
+The Login Page provides a simple and secure interface for user authentication. It includes fields for entering username and password, ensuring quick access to personal# ized services such as order history and recommendations. Filters and search functions remain visible, preserving the browsing experience even while accessing the login form.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/91b5f18c-8b59-44e5-b0dc-7d0b644ab63a" />
 
+# 🎥3. Video
 
+The video presents the team introduction, the problem addressed, and the proposed solution supported by system diagrams. It also includes the user stories selected for Sprint 2, a demonstration of the functional prototype, and the next steps for future development.
+
+*Link*: https://youtu.be/_j1qfI3zTgc?si=mMqFM-AXdiLQGWSb

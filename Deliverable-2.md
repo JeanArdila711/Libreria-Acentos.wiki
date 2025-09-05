@@ -80,3 +80,4 @@ The BookRecommender entity manages personalized recommendations for each user. I
 
 
 ---
+# 🎨 2. Mockups

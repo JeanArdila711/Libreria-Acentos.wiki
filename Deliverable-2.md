@@ -104,8 +104,12 @@ The Login Page provides a simple and secure interface for user authentication. I
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/91b5f18c-8b59-44e5-b0dc-7d0b644ab63a" />
 
+---
+
 # 🎥3. Video
 
 The video presents the team introduction, the problem addressed, and the proposed solution supported by system diagrams. It also includes the user stories selected for Sprint 2, a demonstration of the functional prototype, and the next steps for future development.
 
 *Link*: https://youtu.be/_j1qfI3zTgc?si=mMqFM-AXdiLQGWSb
+
+---

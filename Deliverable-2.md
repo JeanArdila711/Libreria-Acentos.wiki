@@ -2,30 +2,45 @@
 ---
 
 ## 🖥️1.1 Deployment Diagram
-
- ## A) Web Client
+ ### A) Web Client
 
 The Web Client represents the end users who interact with the system through a standard web browser. All communication is established over HTTPS, ensuring data confidentiality and integrity during transmission. From this interface, users are able to browse the catalog, search for books, view promotional offers, and place orders directly on the platform.
 
-## B) Admin Actor
+### B) Admin Actor
 
 The Admin Actor is responsible for managing catalog data, users, and promotional offers within the platform. Administrators connect through HTTPS to guarantee secure communication, and their operations are routed to the same web server as regular users but with privileged access to specialized administration modules.
 
-## C) Web Server (Django)
+### C) Web Server (Django)
 
 The Web Server is the core of the system, implemented with the Django framework, which manages the business logic. It contains several deployment components, including the Book Catalog that manages the storage, retrieval, and display of books; the Offers Module that handles the creation and visualization of promotions; the Login and Sessions component that manages authentication and secure access; and the AI Recommendation System that connects with an external microservice to generate personalized book suggestions. The Web Server serves as the intermediary between the client, the admin, the database, and the AI microservice, ensuring smooth integration across all parts of the system.
 
-## D) Database Server (PostgreSQL)
+### D) Database Server (PostgreSQL)
 
 The Database Server stores all persistent system information using PostgreSQL. Its relational schema includes tables for Books (title, author, category, price, availability), Users (accounts, credentials, roles), and Offers (discounts with start and end dates). This server is connected to the Web Server through a secure internal network, which prevents unauthorized external access and ensures data confidentiality and reliability.
 
-## E) AI Microservice
+### E) AI Microservice
 
 The AI Microservice is an external component accessed through an API. It provides personalized book recommendations via a RESTful service, extending the platform’s functionality by integrating machine learning or external algorithms without overloading the core application. This modular approach allows scalability and flexibility for future enhancements in the recommendation system.
 
-## F) Communication and Security
+### F) Communication and Security
 
 All external interactions, such as those between the Web Client and Web Server or between the Admin and Web Server, are conducted over HTTPS to guarantee confidentiality and data integrity. The secure internal network ensures protected communication between the Web Server and the Database Server, while the API connection with the AI Microservice is also secured to maintain reliability and integrity of the exchanged data.
-
+---
 ## 🧩1.2 Component Diagram
+
+### A) Admin Panel – Django Admin
+
+The Admin Panel, implemented with Django Admin, is used by administrators to perform CRUD operations on books, stock, and orders. It provides privileged access to manage the platform’s core resources and communicates directly with the backend to validate and update the data stored in the system.
+
+### B) Frontend Web – Django Templates
+
+The Frontend Web is built with Django Templates and represents the user interface of the system. Through this interface, users can search for books, view details, manage their shopping cart, and interact with the chatbot. The frontend relies on backend APIs to present dynamic and updated information.
+
+### C) Backend – Django 5 & Django REST Framework
+
+The Backend, developed with Django 5 and the Django REST Framework, contains the main business logic of the platform. It manages user authentication and permissions through Django Auth and provides several APIs, such as Orders for cart and purchase management, Catalog for accessing books and categories, Ratings for reviews and evaluations, and the AI Chatbot Service, which offers personalized recommendations.
+
+### D) Database – PostgreSQL 16
+
+The Database Server, implemented in PostgreSQL 16, stores all persistent system information. It includes relational tables such as Users, which hold credentials and roles; Books, which contain metadata like title, author, and availability; Orders, which record purchases and cart data; and Ratings, which store user reviews. The backend communicates with this database to ensure data consistency and reliability.
 

@@ -61,6 +61,6 @@
 - Conduct short knowledge-sharing sessions to strengthen team skills.
 
 ### What should we stop doing? (Process problems and bottlenecks)
-- Developing without confirming necessary external dependencies.
-- Accumulating tasks without logging them in the backlog.
-- Making last-minute changes to requirements without team consensus.
+- Overloading team members with simultaneous tasks instead of prioritizing.
+- Skipping proper documentation when implementing new features.
+- Holding long, unstructured meetings that reduce productivity.

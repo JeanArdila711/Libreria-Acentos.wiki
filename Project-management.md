@@ -60,3 +60,7 @@
 - Track technical debt and schedule time for refactoring.
 - Conduct short knowledge-sharing sessions to strengthen team skills.
 
+### What should we stop doing? (Process problems and bottlenecks)
+- Developing without confirming necessary external dependencies.
+- Accumulating tasks without logging them in the backlog.
+- Making last-minute changes to requirements without team consensus.

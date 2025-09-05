@@ -1,16 +1,31 @@
-# 📘 1. Introduction
-
-
-This deliverable presents the solution design and functionality preview of the project developed during Sprint 2. It includes the system’s deployment and component architecture, the relational data model, and user interface mockups, as well as a functional prototype that validates the requirements committed for this stage. The objective of this deliverable is to demonstrate tangible progress, ensure alignment between design and implementation, and provide a solid foundation for future iterations.
-
----
-##  🎯 1.1 Purpose
-
-The purpose of the platform is to provide physical bookstores with a modern digital solution that simplifies book searching, offers personalized recommendations, and enables quick purchases. By addressing these needs, the system aims to improve customer experience, strengthen the competitiveness of physical bookstores against online retailers, and support their sustainable digital transformation.
-
+# 📘1. Architecture & Data 
 ---
 
-## 📦 1.2 Scope
+## 🖥️1.1 Deployment Diagram
 
----
+ ## A) Web Client
+
+The Web Client represents the end users who interact with the system through a standard web browser. All communication is established over HTTPS, ensuring data confidentiality and integrity during transmission. From this interface, users are able to browse the catalog, search for books, view promotional offers, and place orders directly on the platform.
+
+## B) Admin Actor
+
+The Admin Actor is responsible for managing catalog data, users, and promotional offers within the platform. Administrators connect through HTTPS to guarantee secure communication, and their operations are routed to the same web server as regular users but with privileged access to specialized administration modules.
+
+## C) Web Server (Django)
+
+The Web Server is the core of the system, implemented with the Django framework, which manages the business logic. It contains several deployment components, including the Book Catalog that manages the storage, retrieval, and display of books; the Offers Module that handles the creation and visualization of promotions; the Login and Sessions component that manages authentication and secure access; and the AI Recommendation System that connects with an external microservice to generate personalized book suggestions. The Web Server serves as the intermediary between the client, the admin, the database, and the AI microservice, ensuring smooth integration across all parts of the system.
+
+## D) Database Server (PostgreSQL)
+
+The Database Server stores all persistent system information using PostgreSQL. Its relational schema includes tables for Books (title, author, category, price, availability), Users (accounts, credentials, roles), and Offers (discounts with start and end dates). This server is connected to the Web Server through a secure internal network, which prevents unauthorized external access and ensures data confidentiality and reliability.
+
+## E) AI Microservice
+
+The AI Microservice is an external component accessed through an API. It provides personalized book recommendations via a RESTful service, extending the platform’s functionality by integrating machine learning or external algorithms without overloading the core application. This modular approach allows scalability and flexibility for future enhancements in the recommendation system.
+
+## F) Communication and Security
+
+All external interactions, such as those between the Web Client and Web Server or between the Admin and Web Server, are conducted over HTTPS to guarantee confidentiality and data integrity. The secure internal network ensures protected communication between the Web Server and the Database Server, while the API connection with the AI Microservice is also secured to maintain reliability and integrity of the exchanged data.
+
+## 🧩1.2 Component Diagram
 

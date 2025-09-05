@@ -46,6 +46,8 @@ The Backend, developed with Django 5 and the Django REST Framework, contains the
 
 The Database Server, implemented in PostgreSQL 16, stores all persistent system information. It includes relational tables such as Users, which hold credentials and roles; Books, which contain metadata like title, author, and availability; Orders, which record purchases and cart data; and Ratings, which store user reviews. The backend communicates with this database to ensure data consistency and reliability.
 ---
+
+
 ##🗂️ 1.3 Data Model
 
 ### A) User

@@ -52,7 +52,7 @@ The Database Server, implemented in PostgreSQL 16, stores all persistent system 
 ---
 
 
-##🗂️ 1.3 Data Model
+## 🗂️ 1.3 Data Model
 
 ### A) User
 

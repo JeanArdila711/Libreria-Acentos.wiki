@@ -324,4 +324,6 @@ The Nexus platform is a web-based standalone application serving as the digital 
 10. All information must be stored in a secure PostgreSQL database.  
 
 ---
-
+## video
+https://youtu.be/_j1qfI3zTgc?si=xPfeTlTejS3MI2m9
+---

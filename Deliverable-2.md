@@ -9,3 +9,8 @@ This deliverable presents the solution design and functionality preview of the p
 The purpose of the platform is to provide physical bookstores with a modern digital solution that simplifies book searching, offers personalized recommendations, and enables quick purchases. By addressing these needs, the system aims to improve customer experience, strengthen the competitiveness of physical bookstores against online retailers, and support their sustainable digital transformation.
 
 ---
+
+## 📦 1.2 Scope
+
+---
+

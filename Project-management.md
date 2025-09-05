@@ -42,3 +42,15 @@
 | **Jean Carlo Ardila** | Improved query performance. | Create the section introduction and develop the Relational Database Model. | Integrating the section introduction with the main code.|
 | **Yessetk Rodriguez** | Delivered the order module for in-store pickup and digital ticket generation. | Implement the search filters, the promotions functionality, the catalog module, and also develop the mockups.| Managing the complexity of implementing several functionalities simultaneously.|
 | **Tomas Posada Suarez** | Aligned requirements with implementation of order module and API integration. | Develop the Deployment Diagram.| Guarantee that the deployment diagram remains up-to-date and consistent with the real system architecture.|
+---
+
+## Team Retrospective
+
+### What should we continue doing? (Best practices)
+
+- Continue strengthening communication among team members.
+- Keep the Kanban board updated more frequently.
+- Improve the delivery times of collaborative tasks.
+- Maintain best practices in code development and documentation.
+
+###  What should we start doing? (Process improvements)

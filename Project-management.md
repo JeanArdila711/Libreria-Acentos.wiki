@@ -54,3 +54,9 @@
 - Maintain best practices in code development and documentation.
 
 ###  What should we start doing? (Process improvements)
+
+- Establish regular sprint reviews to align progress with goals.
+- Document architectural and design decisions in a shared space.
+- Track technical debt and schedule time for refactoring.
+- Conduct short knowledge-sharing sessions to strengthen team skills.
+

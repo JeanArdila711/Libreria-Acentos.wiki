@@ -81,3 +81,27 @@ The BookRecommender entity manages personalized recommendations for each user. I
 
 ---
 # 🎨 2. Mockups
+
+These mockups provide an initial visualization of how the Acentos platform will support its core functionalities. They illustrate the processes of book searching, catalog browsing, promotions display, and user authentication, while also emphasizing responsive design, simplicity, and consistency to ensure an intuitive and accessible experience for all users.
+
+---
+### A) Catalog View
+
+The Catalog View mockup displays the list of books available in the store. Featured titles are shown with their price, genre, and a “see more” button to access detailed information. On the right panel, users can search by title, author, or genre and apply filters to refine results. This design facilitates book discovery and simplifies the navigation process.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f1a5d518-b73b-4ee2-98de-73e29b5db25c" />
+
+### B) Promotions Page
+
+The Promotions Page highlights special offers such as “2x1 on selected books” or “15% discount for students.” It also showcases thematic collections and best sellers, encouraging customers to explore new titles while benefiting from discounts. The interface includes filtering options on the side, maintaining consistency across the platform.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/52fa8424-05b0-417b-aad9-4c56ae9fe55f" />
+
+
+### C) Login Page
+
+The Login Page provides a simple and secure interface for user authentication. It includes fields for entering username and password, ensuring quick access to personalized services such as order history and recommendations. Filters and search functions remain visible, preserving the browsing experience even while accessing the login form.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/91b5f18c-8b59-44e5-b0dc-7d0b644ab63a" />
+
+

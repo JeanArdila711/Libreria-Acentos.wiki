@@ -45,4 +45,32 @@ The Backend, developed with Django 5 and the Django REST Framework, contains the
 ### D) Database – PostgreSQL 16
 
 The Database Server, implemented in PostgreSQL 16, stores all persistent system information. It includes relational tables such as Users, which hold credentials and roles; Books, which contain metadata like title, author, and availability; Orders, which record purchases and cart data; and Ratings, which store user reviews. The backend communicates with this database to ensure data consistency and reliability.
+---
+##🗂️ 1.3 Data Model
 
+### A) User
+
+The User entity stores the essential information of each client, such as ID, name, username, password, address, phone number, and email. It also contains methods to log in, log out, purchase books, and edit personal information. Each user can be associated with multiple shopping carts and orders, which reflect their interactions within the platform.
+
+### B) Admin
+
+The Admin entity represents the administrators responsible for managing the system. It includes attributes like ID, name, username, and password, as well as methods to add, edit, or delete books. Through this entity, the catalog is kept up to date and relevant for users.
+
+### C) Books
+
+The Books entity manages the catalog information, including author, format, description, genre, image, ISBN, number of pages, rating, price, and stock. It allows retrieving book details through its method book_info(). Books are associated with shopping carts, orders, and administrators who update their records.
+
+### D) ShoppingCart
+
+The ShoppingCart entity stores temporary selections made by a user. It includes attributes such as cart ID, user ID, books added, and total price. It has methods to add or remove books, calculate the total, and proceed to checkout. Each user may have one or more shopping carts, depending on their activity.
+
+### E)Order
+
+The Order entity represents confirmed purchases. It stores the order ID, user ID, list of books, order date, total price, and status. Its method update_status() allows changing the order’s state (e.g., pending, completed, canceled). Orders are linked to users and contain multiple books from the catalog.
+
+### F) BookRecommender
+
+The BookRecommender entity manages personalized recommendations for each user. It stores the recommender ID, user ID, recommended books, and the recommendation strategy used. Its methods include generating, setting strategies, retrieving, and clearing recommendations. This entity allows the system to provide intelligent suggestions based on user preferences.
+
+
+---

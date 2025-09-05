@@ -24,7 +24,7 @@ The AI Microservice is an external component accessed through an API. It provide
 
 ### F) Communication and Security
 
-All external interactions, such as those between the Web Client and Web Server or between the Admin and Web Server, are conducted over HTTPS to guarantee confidentiality and data integrity. The secure internal network ensures protected communication between the Web Server and the Database Server, while the API connection with the AI Microservice is also secured to maintain reliability and integrity of the exchanged data.
+  All external interactions, such as those between the Web Client and Web Server or between the Admin and Web Server, are conducted over HTTPS to guarantee confidentiality and data integrity. The secure internal network ensures protected communication between the Web Server and the Database Server, while the API connection with the AI Microservice is also secured to maintain reliability and integrity of the exchanged data.
 ---
 ## 🧩1.2 Component Diagram
 

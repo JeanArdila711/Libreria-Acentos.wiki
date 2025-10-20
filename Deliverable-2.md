@@ -25,6 +25,8 @@ The AI Microservice is an external component accessed through an API. It provide
 ### F) Communication and Security
 
 All external interactions, such as those between the Web Client and Web Server or between the Admin and Web Server, are conducted over HTTPS to guarantee confidentiality and data integrity. The secure internal network ensures protected communication between the Web Server and the Database Server, while the API connection with the AI Microservice is also secured to maintain reliability and integrity of the exchanged data.
+---
+<img width="780" height="463" alt="image (1)" src="https://github.com/user-attachments/assets/41ac3d67-3d31-4e91-8e6c-d510776a1ee3" />
 
 ---
 
@@ -48,6 +50,8 @@ The Backend, developed with Django 5 and the Django REST Framework, contains the
 The Database Server, implemented in PostgreSQL 16, stores all persistent system information. It includes relational tables such as Users, which hold credentials and roles; Books, which contain metadata like title, author, and availability; Orders, which record purchases and cart data; and Ratings, which store user reviews. The backend communicates with this database to ensure data consistency and reliability.
 
 
+---
+<img width="833" height="742" alt="image (2)" src="https://github.com/user-attachments/assets/95018523-62d9-422a-8b95-4dccc718eb20" />
 
 ---
 
@@ -77,7 +81,8 @@ The Order entity represents confirmed purchases. It stores the order ID, user ID
 ### F) BookRecommender
 
 The BookRecommender entity manages personalized recommendations for each user. It stores the recommender ID, user ID, recommended books, and the recommendation strategy used. Its methods include generating, setting strategies, retrieving, and clearing recommendations. This entity allows the system to provide intelligent suggestions based on user preferences.
-
+---
+![WhatsApp Image 2025-10-17 at 5 35 38 PM](https://github.com/user-attachments/assets/877e9c7c-6e53-4141-82e0-7e71c39b0995)
 
 ---
 # 🎨 2. Mockups

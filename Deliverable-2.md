@@ -82,6 +82,8 @@ The Order entity represents confirmed purchases. It stores the order ID, user ID
 ### F) BookRecommender
 
 The BookRecommender entity manages personalized recommendations for each user. It stores the recommender ID, user ID, recommended books, and the recommendation strategy used. Its methods include generating, setting strategies, retrieving, and clearing recommendations. This entity allows the system to provide intelligent suggestions based on user preferences.
+
+
 ---
 ![WhatsApp Image 2025-10-17 at 5 35 38 PM](https://github.com/user-attachments/assets/877e9c7c-6e53-4141-82e0-7e71c39b0995)
 

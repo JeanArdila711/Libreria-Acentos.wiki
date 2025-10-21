@@ -65,73 +65,108 @@
 - Skipping proper documentation when implementing new features.
 - Holding long, unstructured meetings that reduce productivity.
 
-<html>
-<body>
-<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Weekly Meeting Records - Week 3</h2>
-<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Student | What did you do last week? | What will you do this week? | Obstacles?
--- | -- | -- | --
-Diego Eduardo Chourio García | Implemented the user authentication and registration module. | Complete PostgreSQL database integration with the website and implement user profile management system. | Compatibility issues when integrating book information into the website using the database.
-Jerónimo Restrepo Cardona | Integrated the catalog with the external inventory source. | Finalize the system component model and optimize catalog queries for better response times. | Defining a uniform level of detail for all components.
-Sara Echeverri Gómez | Added the promotions section. | Update and maintain the Kanban board, consolidate the homepage with all navigation elements, and produce the progress demo video. | Keeping the Kanban board updated correctly and consistently with actual project progress.
-Jean Carlo Ardila | Improved query performance. | Develop the system introduction documentation, complete the relational database model, and review code with identified technical debt. | Integrating the introduction section with the main codebase.
-Yessetk Rodriguez | Delivered the order module for in-store pickup and digital ticket generation. | Implement search filters in the catalog (high priority) and develop mockups of main interfaces. | Managing the complexity of implementing several functionalities simultaneously.
-Tomas Posada Suarez | Aligned requirements with implementation of order module and API integration. | Develop the complete deployment diagram and create a shared architectural decisions document. | Ensuring the deployment diagram remains up-to-date and reflects the real system architecture.
+## Weekly Meeting Records - Week 3
 
-</pre>
-<hr class="border-border-300 my-2">
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Team Retrospective</h2>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">What should we continue doing? (Best practices)</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">Maintain CI/CD pipeline with automatic tests on each commit.</li>
-<li class="whitespace-normal break-words">Continue mandatory code review by at least 2 team members.</li>
-<li class="whitespace-normal break-words">Keep documentation as code within the repository.</li>
-<li class="whitespace-normal break-words">Sustain velocity metrics tracking and burndown charts.</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">What should we start doing? (Process improvements)</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">Implement definition of done checklist for each task.</li>
-<li class="whitespace-normal break-words">Schedule final demo preparation and rehearsal sessions.</li>
-<li class="whitespace-normal break-words">Consolidate all project documentation for final delivery.</li>
-<li class="whitespace-normal break-words">Prepare post-project lessons learned document.</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">What should we stop doing? (Process problems and bottlenecks)</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">Avoid adding new features without proper testing.</li>
-<li class="whitespace-normal break-words">Stop underestimating time required for documentation tasks.</li>
-<li class="whitespace-normal break-words">Reduce context switching between multiple complex tasks.</li>
-</ul>
-<hr class="border-border-300 my-2">
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">📊 Project Progress Summary (Weeks 1-5)</h2>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">Completed Modules:</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">✅ User authentication and registration</li>
-<li class="whitespace-normal break-words">✅ Product catalog with filters and search</li>
-<li class="whitespace-normal break-words">✅ Promotions system</li>
-<li class="whitespace-normal break-words">✅ Order module with in-store pickup</li>
-<li class="whitespace-normal break-words">✅ Shopping cart and wishlist</li>
-<li class="whitespace-normal break-words">✅ Reviews and ratings system</li>
-<li class="whitespace-normal break-words">✅ Admin dashboard</li>
-<li class="whitespace-normal break-words">✅ OpenAI integration for recommendations</li>
-<li class="whitespace-normal break-words">✅ Payment system</li>
-<li class="whitespace-normal break-words">✅ Notifications and transactional emails</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">Documentation Deliverables:</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">✅ Product vision and user stories</li>
-<li class="whitespace-normal break-words">✅ Domain, component, and deployment diagrams</li>
-<li class="whitespace-normal break-words">✅ Relational database model</li>
-<li class="whitespace-normal break-words">✅ Technical API documentation</li>
-<li class="whitespace-normal break-words">✅ Interface mockups</li>
-<li class="whitespace-normal break-words">✅ Progress demo video</li>
-<li class="whitespace-normal break-words">✅ Stakeholder presentation</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">Quality Metrics:</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">Test coverage target: &gt;70%</li>
-<li class="whitespace-normal break-words">Technical debt progressively reduced</li>
-<li class="whitespace-normal break-words">Performance: page load time &lt;2s</li>
-<li class="whitespace-normal break-words">Availability: &gt;99% uptime</li>
-<li class="whitespace-normal break-words">Security: complete audit performed</li></ul><!--EndFragment-->
-</body>
-</html>
+| **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
+|-------------|--------------------------------|----------------------------------|----------------|
+| **Diego Eduardo Chourio García** | Implemented the user authentication and registration module. | Complete PostgreSQL database integration with the website and implement user profile management system. | Compatibility issues when integrating book information into the website using the database. |
+| **Jerónimo Restrepo Cardona** | Integrated the catalog with the external inventory source. | Finalize the system component model and optimize catalog queries for better response times. | Defining a uniform level of detail for all components. |
+| **Sara Echeverri Gómez** | Added the promotions section. | Update and maintain the Kanban board, consolidate the homepage with all navigation elements, and produce the progress demo video. | Keeping the Kanban board updated correctly and consistently with actual project progress. |
+| **Jean Carlo Ardila** | Improved query performance. | Develop the system introduction documentation, complete the relational database model, and review code with identified technical debt. | Integrating the introduction section with the main codebase. |
+| **Yessetk Rodriguez** | Delivered the order module for in-store pickup and digital ticket generation. | Implement search filters in the catalog (high priority) and develop mockups of main interfaces. | Managing the complexity of implementing several functionalities simultaneously. |
+| **Tomas Posada Suarez** | Aligned requirements with implementation of order module and API integration. | Develop the complete deployment diagram and create a shared architectural decisions document. | Ensuring the deployment diagram remains up-to-date and reflects the real system architecture. |
+
+---
+
+## Team Retrospective
+
+### What should we continue doing? (Best practices)
+- Continue strengthening communication among team members.
+- Keep the Kanban board updated more frequently.
+- Improve the delivery times of collaborative tasks.
+- Maintain best practices in code development and documentation.
+
+### What should we start doing? (Process improvements)
+- Establish regular sprint reviews to align progress with goals.
+- Document architectural and design decisions in a shared space.
+- Track technical debt and schedule time for refactoring.
+- Conduct short knowledge-sharing sessions to strengthen team skills.
+
+### What should we stop doing? (Process problems and bottlenecks)
+- Overloading team members with simultaneous tasks instead of prioritizing.
+- Skipping proper documentation when implementing new features.
+- Holding long, unstructured meetings that reduce productivity.
+
+---
+
+---
+
+## Weekly Meeting Records - Week 4
+
+| **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
+|-------------|--------------------------------|----------------------------------|----------------|
+| **Diego Eduardo Chourio García** | Completed PostgreSQL database integration with the website and implemented user profile management. | Implement shopping cart management system, develop wishlist functionality, and integrate frontend form validations. | Managing multiple cart states and ensuring data consistency. |
+| **Jerónimo Restrepo Cardona** | Finalized the system component model and optimized catalog queries. | Implement automatic synchronization system with external inventory, create low-stock alerts for administrators, and optimize database indexes. | Handling synchronization conflicts and maintaining data integrity during updates. |
+| **Sara Echeverri Gómez** | Updated Kanban board, consolidated homepage, and produced progress demo video. | Design and implement "About Us" page, create FAQ page, and develop transactional email templates. | Maintaining consistent design across multiple new pages. |
+| **Jean Carlo Ardila** | Developed system introduction documentation and completed relational database model. | Implement logging and error monitoring system, create admin dashboard with key metrics, and develop sales reports and statistics. | Handling large data volumes in reports without impacting performance. |
+| **Yessetk Rodriguez** | Implemented search filters in the catalog and developed main interface mockups. | Finalize catalog module with pagination, implement book reviews and ratings system, and develop related/recommended books section. | Efficiently calculating related books recommendations. |
+| **Tomas Posada Suarez** | Developed complete deployment diagram and created architectural decisions document. | Complete OpenAI API integration for recommendations, implement AI-powered intelligent search system, and create technical documentation for external APIs usage. | Managing OpenAI API usage limits and costs. |
+
+---
+
+## Team Retrospective
+
+### What should we continue doing? (Best practices)
+- Maintain regular sprint reviews and architectural documentation.
+- Keep technical debt tracking updated with clear priorities.
+- Continue conducting knowledge-sharing sessions.
+- Sustain cross-code reviews before merging.
+
+### What should we start doing? (Process improvements)
+- Implement centralized logging system for better debugging.
+- Set up staging environment for pre-production testing.
+- Document APIs using OpenAPI/Swagger format.
+- Track code metrics (test coverage, cyclomatic complexity).
+
+### What should we stop doing? (Process problems and bottlenecks)
+- Avoid implementing features without proper integration planning.
+- Stop postponing technical debt refactoring.
+- Reduce time spent in debugging due to insufficient logging.
+
+---
+
+---
+
+## Weekly Meeting Records - Week 5
+
+| **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
+|-------------|--------------------------------|----------------------------------|----------------|
+| **Diego Eduardo Chourio García** | Implemented shopping cart system, wishlist functionality, and frontend form validations. | Implement payment gateway (simulated or sandbox), develop order processing system, and create confirmation flow with email notifications. | Complex integration with payment gateway and handling different payment scenarios. |
+| **Jerónimo Restrepo Cardona** | Implemented automatic inventory synchronization, low-stock alerts, and optimized database indexes. | Implement automatic database backup system, create disaster recovery procedures, and develop REST API for internal frontend consumption. | Backup execution time and ensuring zero data loss during recovery. |
+| **Sara Echeverri Gómez** | Designed and implemented "About Us" page, FAQ page, and transactional email templates. | Create privacy policy and terms of use pages, design contact page with functional form, and prepare final project presentation for stakeholders. | Ensuring legal compliance with GDPR/data protection regulations. |
+| **Jean Carlo Ardila** | Implemented logging system, admin dashboard with metrics, and sales reports. | Implement complete automated testing suite (unit + integration), configure basic CI/CD pipeline, and conduct code security audit. | Configuring CI/CD pipeline in new environment and achieving target test coverage. |
+| **Yessetk Rodriguez** | Finalized catalog module with pagination, reviews system, and related books section. | Implement real-time notification system, develop user panel with order history, and create order tracking functionality. | Implementing WebSockets for real-time notifications and maintaining connection stability. |
+| **Tomas Posada Suarez** | Completed OpenAI API integration for recommendations and intelligent search system. | Implement AI-based recommendation system, create customer service chatbot with OpenAI, and develop sentiment analysis for reviews. | Managing intensive OpenAI API usage costs and implementing effective caching strategies. |
+
+---
+
+## Team Retrospective
+
+### What should we continue doing? (Best practices)
+- Maintain CI/CD pipeline with automatic tests on each commit.
+- Continue mandatory code review by at least 2 team members.
+- Keep documentation as code within the repository.
+- Sustain velocity metrics tracking and burndown charts.
+
+### What should we start doing? (Process improvements)
+- Implement definition of done checklist for each task.
+- Schedule final demo preparation and rehearsal sessions.
+- Consolidate all project documentation for final delivery.
+- Prepare post-project lessons learned document.
+
+### What should we stop doing? (Process problems and bottlenecks)
+- Avoid adding new features without proper testing.
+- Stop underestimating time required for documentation tasks.
+- Reduce context switching between multiple complex tasks.
+
+---

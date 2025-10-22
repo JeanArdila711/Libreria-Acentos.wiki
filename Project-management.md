@@ -105,12 +105,11 @@
 
 | **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
 |-------------|--------------------------------|----------------------------------|----------------|
-| **Diego Eduardo Chourio García** | Completed PostgreSQL database integration with the website and implemented user profile management. | Implement shopping cart management system, develop wishlist functionality, and integrate frontend form validations. | Managing multiple cart states and ensuring data consistency. |
 | **Jerónimo Restrepo Cardona** | Finalized the system component model and optimized catalog queries. | Implement automatic synchronization system with external inventory, create low-stock alerts for administrators, and optimize database indexes. | Handling synchronization conflicts and maintaining data integrity during updates. |
 | **Sara Echeverri Gómez** | Updated Kanban board, consolidated homepage, and produced progress demo video. | Design and implement "About Us" page, create FAQ page, and develop transactional email templates. | Maintaining consistent design across multiple new pages. |
 | **Jean Carlo Ardila** | Developed system introduction documentation and completed relational database model. | Implement logging and error monitoring system, create admin dashboard with key metrics, and develop sales reports and statistics. | Handling large data volumes in reports without impacting performance. |
 | **Yessetk Rodriguez** | Implemented search filters in the catalog and developed main interface mockups. | Finalize catalog module with pagination, implement book reviews and ratings system, and develop related/recommended books section. | Efficiently calculating related books recommendations. |
-| **Tomas Posada Suarez** | Developed complete deployment diagram and created architectural decisions document. | Complete OpenAI API integration for recommendations, implement AI-powered intelligent search system, and create technical documentation for external APIs usage. | Managing OpenAI API usage limits and costs. |
+
 
 ---
 
@@ -141,12 +140,10 @@
 
 | **Student** | **What did you do last week?** | **What will you do this week?** | **Obstacles?** |
 |-------------|--------------------------------|----------------------------------|----------------|
-| **Diego Eduardo Chourio García** | Implemented shopping cart system, wishlist functionality, and frontend form validations. | Implement payment gateway (simulated or sandbox), develop order processing system, and create confirmation flow with email notifications. | Complex integration with payment gateway and handling different payment scenarios. |
 | **Jerónimo Restrepo Cardona** | Implemented automatic inventory synchronization, low-stock alerts, and optimized database indexes. | Implement automatic database backup system, create disaster recovery procedures, and develop REST API for internal frontend consumption. | Backup execution time and ensuring zero data loss during recovery. |
 | **Sara Echeverri Gómez** | Designed and implemented "About Us" page, FAQ page, and transactional email templates. | Create privacy policy and terms of use pages, design contact page with functional form, and prepare final project presentation for stakeholders. | Ensuring legal compliance with GDPR/data protection regulations. |
 | **Jean Carlo Ardila** | Implemented logging system, admin dashboard with metrics, and sales reports. | Implement complete automated testing suite (unit + integration), configure basic CI/CD pipeline, and conduct code security audit. | Configuring CI/CD pipeline in new environment and achieving target test coverage. |
 | **Yessetk Rodriguez** | Finalized catalog module with pagination, reviews system, and related books section. | Implement real-time notification system, develop user panel with order history, and create order tracking functionality. | Implementing WebSockets for real-time notifications and maintaining connection stability. |
-| **Tomas Posada Suarez** | Completed OpenAI API integration for recommendations and intelligent search system. | Implement AI-based recommendation system, create customer service chatbot with OpenAI, and develop sentiment analysis for reviews. | Managing intensive OpenAI API usage costs and implementing effective caching strategies. |
 
 ---
 
